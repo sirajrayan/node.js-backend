@@ -1,0 +1,16 @@
+{
+  "name": "backenchai",
+  "version": "1.0.0",
+  "description": "a basic app to deploy",
+  "keywords": [
+    "siraj",
+    "cod"
+  ],
+  "license": "ISC",
+  "author": "siraj khan",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start" : "node index.js"
+  }
+}
